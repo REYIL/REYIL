@@ -1,65 +1,79 @@
+
 # REYIL
 
 ## [ SECTION_01 // ABOUT ]
 
-Software Engineer. Web service development, Telegram infrastructure design, and end-to-end process automation.
+Software Engineer working with Python and JavaScript/TypeScript. Developing web applications, Telegram bots, API integrations, and tools for end-to-end process automation.
 
 ---
 
-## [ SECTION_02 // TECH_STK ]
+## [ SECTION_02 // TECH_STACK ]
 
-#### [ TECH_STK // Languages ]
+#### [ LANGUAGES ]
 
 <p>
-  <img src="https://img.shields.io/badge/Python-80%25-e2ff00?style=flat-square&logo=python&logoColor=e2ff00&labelColor=121316" alt="Python — 80%" />
-  <img src="https://img.shields.io/badge/JavaScript_%2F_TypeScript-60%25-e2ff00?style=flat-square&logo=javascript&logoColor=e2ff00&labelColor=121316" alt="JavaScript / TypeScript — 60%" />
-  <img src="https://img.shields.io/badge/C%2B%2B-25%25-e2ff00?style=flat-square&logo=cplusplus&logoColor=e2ff00&labelColor=121316" alt="C++ — 25%" />
-  <img src="https://img.shields.io/badge/C%23-30%25-e2ff00?style=flat-square&logo=sharp&logoColor=e2ff00&labelColor=121316" alt="C# — 30%" />
+  <img src="https://img.shields.io/badge/Python-121316?style=for-the-badge&logo=python&logoColor=e2ff00" />
+  <img src="https://img.shields.io/badge/JavaScript-121316?style=for-the-badge&logo=javascript&logoColor=e2ff00" />
+  <img src="https://img.shields.io/badge/TypeScript-121316?style=for-the-badge&logo=typescript&logoColor=e2ff00" />
 </p>
 
-#### [ TECH_STK // Frontend ]
+#### [ BACKEND ]
 
 <p>
-  <img src="https://img.shields.io/badge/HTML_%2F_CSS-85%25-e2ff00?style=flat-square&logo=html5&logoColor=e2ff00&labelColor=121316" alt="HTML / CSS — 85%" />
-  <img src="https://img.shields.io/badge/Next.js-75%25-e2ff00?style=flat-square&logo=nextdotjs&logoColor=e2ff00&labelColor=121316" alt="Next.js — 75%" />
+  <img src="https://img.shields.io/badge/FastAPI-121316?style=for-the-badge&logo=fastapi&logoColor=e2ff00" />
+  <img src="https://img.shields.io/badge/Django-121316?style=for-the-badge&logo=django&logoColor=e2ff00" />
+  <img src="https://img.shields.io/badge/Flask-121316?style=for-the-badge&logo=flask&logoColor=e2ff00" />
+  <img src="https://img.shields.io/badge/Node.js-121316?style=for-the-badge&logo=nodedotjs&logoColor=e2ff00" />
 </p>
 
-#### [ TECH_STK // Backend / API ]
+#### [ FRONTEND ]
 
 <p>
-  <img src="https://img.shields.io/badge/Django_%2F_FastAPI_%2F_Flask-65%25-e2ff00?style=flat-square&logo=fastapi&logoColor=e2ff00&labelColor=121316" alt="Django / FastAPI / Flask — 65%" />
-  <img src="https://img.shields.io/badge/Telegram_Bots-85%25-e2ff00?style=flat-square&logo=telegram&logoColor=e2ff00&labelColor=121316" alt="Telegram Bots — 85%" />
-  <img src="https://img.shields.io/badge/Selenium_%2F_API-75%25-e2ff00?style=flat-square&logo=selenium&logoColor=e2ff00&labelColor=121316" alt="Selenium / API — 75%" />
-  <img src="https://img.shields.io/badge/SQLite_%2F_ChromaDB-80%25-e2ff00?style=flat-square&logo=sqlite&logoColor=e2ff00&labelColor=121316" alt="SQLite / ChromaDB — 80%" />
+  <img src="https://img.shields.io/badge/Next.js-121316?style=for-the-badge&logo=nextdotjs&logoColor=e2ff00" />
+  <img src="https://img.shields.io/badge/HTML5-121316?style=for-the-badge&logo=html5&logoColor=e2ff00" />
+  <img src="https://img.shields.io/badge/CSS3-121316?style=for-the-badge&logo=css&logoColor=e2ff00" />
 </p>
 
-#### [ TECH_STK // Additional Skills ]
+#### [ TELEGRAM DEVELOPMENT ]
 
 <p>
-  <img src="https://img.shields.io/badge/Poetry_%2F_pipreqs_%2F_tox-35%25-e2ff00?style=flat-square&logo=python&logoColor=e2ff00&labelColor=121316" alt="Poetry / pipreqs / tox — 35%" />
-  <img src="https://img.shields.io/badge/AI_Training_%2F_Fine--tuning-7%25-e2ff00?style=flat-square&labelColor=121316" alt="AI Training / Fine-tuning — 7%" />
-  <img src="https://img.shields.io/badge/Arduino-45%25-e2ff00?style=flat-square&logo=arduino&logoColor=e2ff00&labelColor=121316" alt="Arduino — 45%" />
+  <img src="https://img.shields.io/badge/Telegram_Bots-121316?style=for-the-badge&logo=telegram&logoColor=e2ff00" />
+  <img src="https://img.shields.io/badge/Telegram_Userbots-121316?style=for-the-badge&logo=telegram&logoColor=e2ff00" />
+</p>
+
+#### [ AUTOMATION & INTEGRATIONS ]
+
+<p>
+  <img src="https://img.shields.io/badge/Selenium-121316?style=for-the-badge&logo=selenium&logoColor=e2ff00" />
+  <img src="https://img.shields.io/badge/Requests-121316?style=for-the-badge&logo=python&logoColor=e2ff00" />
+  <img src="https://img.shields.io/badge/BeautifulSoup-121316?style=for-the-badge&logo=python&logoColor=e2ff00" />
+  <img src="https://img.shields.io/badge/REST_API-121316?style=for-the-badge&logoColor=e2ff00" />
+</p>
+
+#### [ DATABASES ]
+
+<p>
+  <img src="https://img.shields.io/badge/SQLite-121316?style=for-the-badge&logo=sqlite&logoColor=e2ff00" />
+  <img src="https://img.shields.io/badge/ChromaDB-121316?style=for-the-badge&logoColor=e2ff00" />
+</p>
+
+#### [ TOOLS & PLATFORMS ]
+
+<p>
+  <img src="https://img.shields.io/badge/GitHub-121316?style=for-the-badge&logo=github&logoColor=e2ff00" />
+  <img src="https://img.shields.io/badge/PyPI-121316?style=for-the-badge&logo=pypi&logoColor=e2ff00" />
+</p>
+
+#### [ HARDWARE ]
+
+<p>
+  <img src="https://img.shields.io/badge/Arduino-121316?style=for-the-badge&logo=arduino&logoColor=e2ff00" />
 </p>
 
 ---
 
-## [ SECTION_03 // KEY_PROJECTS ]
-
-### [MultiEnvEmployer](https://github.com/REYIL/MultiEnvEmployer)
-
-<img src="https://img.shields.io/badge/Python-121316?style=flat-square&logo=python&logoColor=e2ff00&labelColor=121316" alt="Python" /> <img src="https://img.shields.io/badge/Async-121316?style=flat-square" alt="Async" /> <img src="https://img.shields.io/badge/VirtualEnv-121316?style=flat-square" alt="VirtualEnv" /> <img src="https://img.shields.io/badge/PyPI-121316?style=flat-square&logo=pypi&logoColor=e2ff00&labelColor=121316" alt="PyPI" />
-
-A library for safely executing code from different Python virtual environments as regular functions, with isolated dependencies and support for different Python versions.
-
-### [ServerManagementTelegramBot](https://github.com/REYIL/ServerManagementTelegramBot)
-
-<img src="https://img.shields.io/badge/Python-121316?style=flat-square&logo=python&logoColor=e2ff00&labelColor=121316" alt="Python" /> <img src="https://img.shields.io/badge/Telegram-121316?style=flat-square&logo=telegram&logoColor=e2ff00&labelColor=121316" alt="Telegram" /> <img src="https://img.shields.io/badge/Linux-121316?style=flat-square&logo=linux&logoColor=e2ff00&labelColor=121316" alt="Linux" />
-
-A Telegram bot for managing Linux servers, including command execution, monitoring, and file management.
-
----
-
-## [ SECTION_04 // CONTACTS ]
+## [ SECTION_03 // CONTACTS ]
 
 <a href="https://t.me/REYIL_DEV"><img src="https://img.shields.io/badge/Telegram-%40REYIL__DEV-e2ff00?style=for-the-badge&logo=telegram&logoColor=e2ff00&labelColor=121316" alt="Telegram: @REYIL_DEV" /></a>
 <a href="https://pypi.org/user/REYIL/"><img src="https://img.shields.io/badge/PyPI-REYIL-e2ff00?style=for-the-badge&logo=pypi&logoColor=e2ff00&labelColor=121316" alt="PyPI: REYIL" /></a>
+
